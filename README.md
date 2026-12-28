@@ -22,5 +22,9 @@ Build a collection of JavaScript utilities that can help automate common busines
 ## Project Status
 Currently in development.
 
+Exercises are in the `exercises` folder.
+
+Run one with `node exercises/01-variables.js`
+
 ## Author
 Cruxiare
